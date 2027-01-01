@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_counter_label">Mindly scroll counter</string>
+    <string name="scroll_counter_summary">Counts your scrolls in the apps you chose in Mindly and shows the Mindly brain on top of them.</string>
+    <string name="scroll_counter_description">Mindly counts how often you scroll in the apps you chose (for example Instagram or TikTok) and shows a small brain on top of them that gets tired as you scroll more.\n\nMindly only uses which app is open and that a scroll happened. It cannot read what is on your screen, and nothing leaves your phone.\n\nYou can turn this off here at any time.</string>
+</resources>
